@@ -1,0 +1,2 @@
+# wilcoxon_signed_rank
+Wilcoxonの符号順位検定を行うサンプルプログラム
